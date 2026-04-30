@@ -1,0 +1,7 @@
+merchant_name,SUM of transaction_amount,SUM of high_risk_flag
+Alpha Mart,39059,3
+Beta Stores,38656,5
+City Pharma,11528,1
+Delta Travels,18197,1
+Eco Home,8640,0
+Grand Total,116080,10
