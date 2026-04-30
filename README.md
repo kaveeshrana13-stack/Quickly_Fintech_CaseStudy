@@ -7,7 +7,7 @@
 * **Student ID:** bitsom_ftai_2601182
 
 ## Repository
-* **Public GitHub Link:** 
+* **Public GitHub Link:** https://github.com/kaveeshrana13-stack/Quickly_Fintech_CaseStudy
 
 ## Tools Used
 * **Looker Studio:** Used for building the interactive payment operations dashboard and visualizing transaction metrics.
@@ -20,3 +20,4 @@
 
 1. **Clone the repository:**
    ```bash
+https://github.com/kaveeshrana13-stack/Quickly_Fintech_CaseStudy
